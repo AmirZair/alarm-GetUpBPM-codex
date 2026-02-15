@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSHealthShareUsageDescription</key>
+    <string>GetUpBPM reads heart-rate and sleep data to compute your wake threshold.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>GetUpBPM starts a workout session on Apple Watch for live heart-rate streaming during alarms.</string>
+    <key>NSSupportsLiveActivities</key>
+    <false/>
+</dict>
+</plist>

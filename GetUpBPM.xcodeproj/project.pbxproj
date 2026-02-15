@@ -1,0 +1,701 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09589545E59D6C5ECAD6F116 /* GetUpBPMWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B905B45573067841F73A8D /* GetUpBPMWatchApp.swift */; };
+		0CC48B8F3B55D34FEF6F35D4 /* AlarmSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A4685283322092683AF4A2 /* AlarmSetupView.swift */; };
+		0E163F18364ADD20EA6CD6C8 /* GetUpBPMWatchApp.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 614300B8815CEA638B4DA3D0 /* GetUpBPMWatchApp.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1E3E83B4AC2311BE111FF4EE /* AlarmSetupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 721E459CD14BD33C8663A50B /* AlarmSetupViewModel.swift */; };
+		22F3919E00A62BE365AEA826 /* GetUpBPMShared in Frameworks */ = {isa = PBXBuildFile; productRef = A2014CD1F12EE946553C9938 /* GetUpBPMShared */; };
+		29C1ED6EE7CC496103BFC09E /* WatchConnectivityReceiver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28138EC5A64E73F2A4A15D50 /* WatchConnectivityReceiver.swift */; };
+		48F01A6052F2721AEA6AA017 /* IOSWatchConnectivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B31D1F6356A11FB9CE6952 /* IOSWatchConnectivityService.swift */; };
+		4D5D759C61D10EBA2FB45159 /* GetUpBPMWatchExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4DAB57B9DA84D8256B8E17CF /* GetUpBPMWatchExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		613BC88189BBF8C0F1049324 /* PermissionsOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D016EF0E9F833E8CAAD500C5 /* PermissionsOnboardingView.swift */; };
+		61E8EF791E21B71D26ADE5AB /* WakeSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4F178A6B6A29DF011705D3C /* WakeSessionView.swift */; };
+		7D9E4AD2CC1686E9669E7D14 /* IOSAlarmNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E80E41F43D065F3946A7C48 /* IOSAlarmNotificationScheduler.swift */; };
+		B8B3C38BEFEFE48DCAE39745 /* WatchLiveHeartRateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EC44A32D8434C5C02D105DC /* WatchLiveHeartRateService.swift */; };
+		C2D3CCEAA4453DD3C5849292 /* WakeSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E41E97274E5C4DDB16FEB9EB /* WakeSessionViewModel.swift */; };
+		CE1A0F5443835EC6D4C9D783 /* WatchAlarmNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7020285747BC9B15469E715C /* WatchAlarmNotificationScheduler.swift */; };
+		E2B92B7C47A5AE0A099C7DD9 /* GetUpBPMShared in Frameworks */ = {isa = PBXBuildFile; productRef = E5A22B1B8261536E7EF4B02C /* GetUpBPMShared */; };
+		E7B7735738088E02F7026ABE /* GetUpBPMiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26F81D97026E59366705255C /* GetUpBPMiOSApp.swift */; };
+		EDE444EE26B4E980E494E146 /* IOSHealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A14BE9F271425C1AD7CA93F /* IOSHealthKitService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AB3F19916DCCDD0482409A8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A128E717D2690E5FC5BA6B88 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6FF799B2E78B6DC309A0118;
+			remoteInfo = GetUpBPMWatchApp;
+		};
+		FFF8BBAA41969CF88528E403 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A128E717D2690E5FC5BA6B88 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34A605BC543516DF83D8268A;
+			remoteInfo = GetUpBPMWatchExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		229D764060F77F39BDB4C570 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				0E163F18364ADD20EA6CD6C8 /* GetUpBPMWatchApp.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		79C8B7CC13D640A365850D05 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4D5D759C61D10EBA2FB45159 /* GetUpBPMWatchExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		26F81D97026E59366705255C /* GetUpBPMiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetUpBPMiOSApp.swift; sourceTree = "<group>"; };
+		28138EC5A64E73F2A4A15D50 /* WatchConnectivityReceiver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityReceiver.swift; sourceTree = "<group>"; };
+		2A14BE9F271425C1AD7CA93F /* IOSHealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSHealthKitService.swift; sourceTree = "<group>"; };
+		304C3740CECEE6BBA1E7DABF /* GetUpBPMiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GetUpBPMiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E90946099D94487DFABBE15 /* WatchExtension-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "WatchExtension-Info.plist"; sourceTree = "<group>"; };
+		4DAB57B9DA84D8256B8E17CF /* GetUpBPMWatchExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GetUpBPMWatchExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4EC44A32D8434C5C02D105DC /* WatchLiveHeartRateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLiveHeartRateService.swift; sourceTree = "<group>"; };
+		56FB57E920279B1D7A1365CD /* New project */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "New project"; path = .; sourceTree = SOURCE_ROOT; };
+		58B31D1F6356A11FB9CE6952 /* IOSWatchConnectivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSWatchConnectivityService.swift; sourceTree = "<group>"; };
+		5E80E41F43D065F3946A7C48 /* IOSAlarmNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSAlarmNotificationScheduler.swift; sourceTree = "<group>"; };
+		614300B8815CEA638B4DA3D0 /* GetUpBPMWatchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GetUpBPMWatchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7020285747BC9B15469E715C /* WatchAlarmNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchAlarmNotificationScheduler.swift; sourceTree = "<group>"; };
+		721E459CD14BD33C8663A50B /* AlarmSetupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSetupViewModel.swift; sourceTree = "<group>"; };
+		87DCE1A3952BC840A4EA618B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A65CB8A9BFACADE11E5E6E14 /* WatchApp-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "WatchApp-Info.plist"; sourceTree = "<group>"; };
+		B3A4685283322092683AF4A2 /* AlarmSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSetupView.swift; sourceTree = "<group>"; };
+		C1B905B45573067841F73A8D /* GetUpBPMWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetUpBPMWatchApp.swift; sourceTree = "<group>"; };
+		D016EF0E9F833E8CAAD500C5 /* PermissionsOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsOnboardingView.swift; sourceTree = "<group>"; };
+		D4F178A6B6A29DF011705D3C /* WakeSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeSessionView.swift; sourceTree = "<group>"; };
+		E41E97274E5C4DDB16FEB9EB /* WakeSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeSessionViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1C6C03B62030459D82F3926D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2B92B7C47A5AE0A099C7DD9 /* GetUpBPMShared in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9040D3004BCB94F1E2A6546 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22F3919E00A62BE365AEA826 /* GetUpBPMShared in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		01DACAEB4E9320D3DB54DE44 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				87DCE1A3952BC840A4EA618B /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		027970ECD9E318C1C81C361D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7020285747BC9B15469E715C /* WatchAlarmNotificationScheduler.swift */,
+				28138EC5A64E73F2A4A15D50 /* WatchConnectivityReceiver.swift */,
+				4EC44A32D8434C5C02D105DC /* WatchLiveHeartRateService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		05DD39BEBE1AB3476EC849B6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C1B905B45573067841F73A8D /* GetUpBPMWatchApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		14DCE0300093010E35597D8E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5E80E41F43D065F3946A7C48 /* IOSAlarmNotificationScheduler.swift */,
+				2A14BE9F271425C1AD7CA93F /* IOSHealthKitService.swift */,
+				58B31D1F6356A11FB9CE6952 /* IOSWatchConnectivityService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1AA6E713324F60321F1215CA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				26F81D97026E59366705255C /* GetUpBPMiOSApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2F1818DE9C8E3425DC3CBFF7 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				D016EF0E9F833E8CAAD500C5 /* PermissionsOnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		55275C781B313B85D272EF06 /* WakeSession */ = {
+			isa = PBXGroup;
+			children = (
+				D4F178A6B6A29DF011705D3C /* WakeSessionView.swift */,
+				E41E97274E5C4DDB16FEB9EB /* WakeSessionViewModel.swift */,
+			);
+			path = WakeSession;
+			sourceTree = "<group>";
+		};
+		63759044D41FCEC20CC4A1F8 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				05DD39BEBE1AB3476EC849B6 /* App */,
+				E0A5B72A25E3965173213839 /* Features */,
+				9828702373200EFDE5A96E65 /* Resources */,
+				027970ECD9E318C1C81C361D /* Services */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		769B676AA6D9C7EEB15303E5 /* Alarm */ = {
+			isa = PBXGroup;
+			children = (
+				B3A4685283322092683AF4A2 /* AlarmSetupView.swift */,
+				721E459CD14BD33C8663A50B /* AlarmSetupViewModel.swift */,
+			);
+			path = Alarm;
+			sourceTree = "<group>";
+		};
+		786F51EE09640393AE306122 /* iOSApp */ = {
+			isa = PBXGroup;
+			children = (
+				1AA6E713324F60321F1215CA /* App */,
+				FCAA07AFBF19B6501753D622 /* Features */,
+				01DACAEB4E9320D3DB54DE44 /* Resources */,
+				14DCE0300093010E35597D8E /* Services */,
+			);
+			path = iOSApp;
+			sourceTree = "<group>";
+		};
+		82F344490F8343DC2FD2C1EE /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				56FB57E920279B1D7A1365CD /* New project */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		9828702373200EFDE5A96E65 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A65CB8A9BFACADE11E5E6E14 /* WatchApp-Info.plist */,
+				3E90946099D94487DFABBE15 /* WatchExtension-Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		98911BCF7706F3986A755F35 = {
+			isa = PBXGroup;
+			children = (
+				786F51EE09640393AE306122 /* iOSApp */,
+				82F344490F8343DC2FD2C1EE /* Packages */,
+				63759044D41FCEC20CC4A1F8 /* WatchApp */,
+				B2942C67FF0DAEEE59BDE4FB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B2942C67FF0DAEEE59BDE4FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				304C3740CECEE6BBA1E7DABF /* GetUpBPMiOS.app */,
+				614300B8815CEA638B4DA3D0 /* GetUpBPMWatchApp.app */,
+				4DAB57B9DA84D8256B8E17CF /* GetUpBPMWatchExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E0A5B72A25E3965173213839 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				55275C781B313B85D272EF06 /* WakeSession */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		FCAA07AFBF19B6501753D622 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				769B676AA6D9C7EEB15303E5 /* Alarm */,
+				2F1818DE9C8E3425DC3CBFF7 /* Onboarding */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		34A605BC543516DF83D8268A /* GetUpBPMWatchExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4144D05DE50EB7934D680280 /* Build configuration list for PBXNativeTarget "GetUpBPMWatchExtension" */;
+			buildPhases = (
+				094C6072027092D248996DFF /* Sources */,
+				1C6C03B62030459D82F3926D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GetUpBPMWatchExtension;
+			packageProductDependencies = (
+				E5A22B1B8261536E7EF4B02C /* GetUpBPMShared */,
+			);
+			productName = GetUpBPMWatchExtension;
+			productReference = 4DAB57B9DA84D8256B8E17CF /* GetUpBPMWatchExtension.appex */;
+			productType = "com.apple.product-type.watchkit2-extension";
+		};
+		4E79A2F1A5ABAAF77EA28AF3 /* GetUpBPMiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A9E935E503E6905A6E30C50 /* Build configuration list for PBXNativeTarget "GetUpBPMiOS" */;
+			buildPhases = (
+				DAB02039A41844368E886A7F /* Sources */,
+				C9040D3004BCB94F1E2A6546 /* Frameworks */,
+				229D764060F77F39BDB4C570 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09CA7CFE6466215F568077F3 /* PBXTargetDependency */,
+			);
+			name = GetUpBPMiOS;
+			packageProductDependencies = (
+				A2014CD1F12EE946553C9938 /* GetUpBPMShared */,
+			);
+			productName = GetUpBPMiOS;
+			productReference = 304C3740CECEE6BBA1E7DABF /* GetUpBPMiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E6FF799B2E78B6DC309A0118 /* GetUpBPMWatchApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B2C56EADF0F91C2FE96E91E /* Build configuration list for PBXNativeTarget "GetUpBPMWatchApp" */;
+			buildPhases = (
+				CA187C3DBC532275DFD3512A /* Sources */,
+				79C8B7CC13D640A365850D05 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2AE0D99F5448CB60D149935 /* PBXTargetDependency */,
+			);
+			name = GetUpBPMWatchApp;
+			packageProductDependencies = (
+			);
+			productName = GetUpBPMWatchApp;
+			productReference = 614300B8815CEA638B4DA3D0 /* GetUpBPMWatchApp.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A128E717D2690E5FC5BA6B88 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					34A605BC543516DF83D8268A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					4E79A2F1A5ABAAF77EA28AF3 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					E6FF799B2E78B6DC309A0118 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D473F2D2C7843B5B4214AFF8 /* Build configuration list for PBXProject "GetUpBPM" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 98911BCF7706F3986A755F35;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A728730669333CC56FB84EFA /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E6FF799B2E78B6DC309A0118 /* GetUpBPMWatchApp */,
+				34A605BC543516DF83D8268A /* GetUpBPMWatchExtension */,
+				4E79A2F1A5ABAAF77EA28AF3 /* GetUpBPMiOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		094C6072027092D248996DFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09589545E59D6C5ECAD6F116 /* GetUpBPMWatchApp.swift in Sources */,
+				61E8EF791E21B71D26ADE5AB /* WakeSessionView.swift in Sources */,
+				C2D3CCEAA4453DD3C5849292 /* WakeSessionViewModel.swift in Sources */,
+				CE1A0F5443835EC6D4C9D783 /* WatchAlarmNotificationScheduler.swift in Sources */,
+				29C1ED6EE7CC496103BFC09E /* WatchConnectivityReceiver.swift in Sources */,
+				B8B3C38BEFEFE48DCAE39745 /* WatchLiveHeartRateService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA187C3DBC532275DFD3512A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB02039A41844368E886A7F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0CC48B8F3B55D34FEF6F35D4 /* AlarmSetupView.swift in Sources */,
+				1E3E83B4AC2311BE111FF4EE /* AlarmSetupViewModel.swift in Sources */,
+				E7B7735738088E02F7026ABE /* GetUpBPMiOSApp.swift in Sources */,
+				7D9E4AD2CC1686E9669E7D14 /* IOSAlarmNotificationScheduler.swift in Sources */,
+				EDE444EE26B4E980E494E146 /* IOSHealthKitService.swift in Sources */,
+				48F01A6052F2721AEA6AA017 /* IOSWatchConnectivityService.swift in Sources */,
+				613BC88189BBF8C0F1049324 /* PermissionsOnboardingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09CA7CFE6466215F568077F3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6FF799B2E78B6DC309A0118 /* GetUpBPMWatchApp */;
+			targetProxy = AB3F19916DCCDD0482409A8E /* PBXContainerItemProxy */;
+		};
+		B2AE0D99F5448CB60D149935 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34A605BC543516DF83D8268A /* GetUpBPMWatchExtension */;
+			targetProxy = FFF8BBAA41969CF88528E403 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2D1260C7C05BFEDC26F4378D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iOSApp/Resources/GetUpBPMiOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iOSApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.getupbpm;
+				PRODUCT_NAME = GetUpBPM;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		54DF55DB22A3FAEA5A69E269 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		7E8E7823FD1BFBBEABF5143A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		82D5A9636081AF29E160715F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "WatchApp/Resources/WatchApp-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.getupbpm.watchkitapp;
+				PRODUCT_NAME = "GetUpBPM Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		9B8C4FF1D0D9F036740E5379 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/Resources/GetUpBPMWatchExtension.entitlements;
+				INFOPLIST_FILE = "WatchApp/Resources/WatchExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.getupbpm.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "GetUpBPM Watch Extension";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		9C31B518368C3EED73E24BE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "WatchApp/Resources/WatchApp-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.getupbpm.watchkitapp;
+				PRODUCT_NAME = "GetUpBPM Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		A054DF04FB36C7F8B82DD76C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/Resources/GetUpBPMWatchExtension.entitlements;
+				INFOPLIST_FILE = "WatchApp/Resources/WatchExtension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.getupbpm.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "GetUpBPM Watch Extension";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		CBD4AC8B07581CBDA4CBE40B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iOSApp/Resources/GetUpBPMiOS.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iOSApp/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.getupbpm;
+				PRODUCT_NAME = GetUpBPM;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4144D05DE50EB7934D680280 /* Build configuration list for PBXNativeTarget "GetUpBPMWatchExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A054DF04FB36C7F8B82DD76C /* Debug */,
+				9B8C4FF1D0D9F036740E5379 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5B2C56EADF0F91C2FE96E91E /* Build configuration list for PBXNativeTarget "GetUpBPMWatchApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82D5A9636081AF29E160715F /* Debug */,
+				9C31B518368C3EED73E24BE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A9E935E503E6905A6E30C50 /* Build configuration list for PBXNativeTarget "GetUpBPMiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D1260C7C05BFEDC26F4378D /* Debug */,
+				CBD4AC8B07581CBDA4CBE40B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D473F2D2C7843B5B4214AFF8 /* Build configuration list for PBXProject "GetUpBPM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54DF55DB22A3FAEA5A69E269 /* Debug */,
+				7E8E7823FD1BFBBEABF5143A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A728730669333CC56FB84EFA /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A2014CD1F12EE946553C9938 /* GetUpBPMShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GetUpBPMShared;
+		};
+		E5A22B1B8261536E7EF4B02C /* GetUpBPMShared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GetUpBPMShared;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A128E717D2690E5FC5BA6B88 /* Project object */;
+}

@@ -1,0 +1,83 @@
+name: GetUpBPM
+options:
+  minimumXcodeGenVersion: 2.44.0
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+packages:
+  GetUpBPMShared:
+    path: .
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+targets:
+  GetUpBPMiOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: iOSApp/App
+      - path: iOSApp/Features
+      - path: iOSApp/Services
+      - path: iOSApp/Resources
+        excludes:
+          - GetUpBPMiOS.entitlements
+          - iOS-InfoKeys.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.getupbpm
+        PRODUCT_NAME: GetUpBPM
+        INFOPLIST_FILE: iOSApp/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: iOSApp/Resources/GetUpBPMiOS.entitlements
+    dependencies:
+      - target: GetUpBPMWatchApp
+      - package: GetUpBPMShared
+        product: GetUpBPMShared
+
+  GetUpBPMWatchApp:
+    type: com.apple.product-type.application.watchapp2-container
+    platform: watchOS
+    sources:
+      - path: WatchApp/Resources
+        includes:
+          - WatchApp-Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.getupbpm.watchkitapp
+        PRODUCT_NAME: GetUpBPM Watch App
+        INFOPLIST_FILE: WatchApp/Resources/WatchApp-Info.plist
+    dependencies:
+      - target: GetUpBPMWatchExtension
+
+  GetUpBPMWatchExtension:
+    type: watchkit2-extension
+    platform: watchOS
+    sources:
+      - path: WatchApp/App
+      - path: WatchApp/Features
+      - path: WatchApp/Services
+      - path: WatchApp/Resources
+        excludes:
+          - WatchApp-Info.plist
+          - GetUpBPMWatchExtension.entitlements
+          - Watch-InfoKeys.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.getupbpm.watchkitapp.watchkitextension
+        PRODUCT_NAME: GetUpBPM Watch Extension
+        INFOPLIST_FILE: WatchApp/Resources/WatchExtension-Info.plist
+        CODE_SIGN_ENTITLEMENTS: WatchApp/Resources/GetUpBPMWatchExtension.entitlements
+    dependencies:
+      - package: GetUpBPMShared
+        product: GetUpBPMShared
+schemes:
+  GetUpBPM:
+    build:
+      targets:
+        GetUpBPMiOS: all
+    run:
+      config: Debug
+    test:
+      config: Debug
